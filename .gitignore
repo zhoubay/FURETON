@@ -1,0 +1,43 @@
+# Only the public repository roots are eligible for Git.
+/*
+!/.gitignore
+!/.gitattributes
+!/.github/
+!/README.md
+!/README.zh-CN.md
+!/LICENSE
+!/CITATION.cff
+!/pyproject.toml
+!/MANIFEST.json
+!/src/
+!/scripts/
+!/configs/
+!/environment/
+!/docs/
+!/data/
+!/tests/
+
+# Frozen payloads are distributed in Hugging Face data bundles.
+/data/benchmark/benchmark_final.json
+/data/checkpoints/
+/data/embeddings/
+/data/inputs/
+/data/search/
+/data/text/
+
+# Local manuscript and migration evidence stay outside the public repository.
+/paper/
+/TODO.md
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store

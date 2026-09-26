@@ -1,0 +1,34 @@
+schema_version = "1.0"
+default_profile = "paper_mmseqs2"
+
+[inputs]
+fasta = "data/inputs/full_pool.fasta"
+accessions = "data/inputs/full_filtered_accessions.txt"
+# Set an external PDB directory with --structures; no machine path is embedded.
+structures = ""
+
+[tools]
+mmseqs2 = "mmseqs"
+foldseek = "foldseek"
+
+[profiles.paper_mmseqs2]
+backend = "mmseqs2"
+description = "MMseqs2 all-against-all search recipe specified by the benchmark protocol."
+reference_kind = "paper_recipe"
+reference_revision = "17b688d21dda57fc5f5b7286ecba7ec003d4717f"
+output_dir = "local/searches/paper_mmseqs2"
+createdb_arguments = []
+search_arguments = ["--min-seq-id", "0.0", "-e", "10", "--max-seqs", "100000", "-s", "7.5"]
+m8_columns = ["query", "target", "pident", "alnlen", "evalue", "bits"]
+# No thread flag was specified in this recipe; --threads can set one explicitly.
+
+[profiles.paper_foldseek]
+backend = "foldseek"
+description = "Foldseek recipe specified by the benchmark protocol; not proof of the historical production invocation."
+reference_kind = "paper_recipe"
+reference_revision = "70cea935733e0f70e3e10a0572b45ba6e21bfa2d"
+output_dir = "local/searches/paper_foldseek"
+threads = 96
+createdb_arguments = ["--chain-name-mode", "0"]
+search_arguments = ["-a", "1", "-e", "1", "--max-seqs", "100000", "-c", "0.3", "--cov-mode", "1"]
+m8_columns = ["query", "target", "alntmscore", "evalue", "bits", "qcov", "tcov", "alnlen"]

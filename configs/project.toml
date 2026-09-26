@@ -1,0 +1,7 @@
+[project]
+name = "FURETON"
+
+[paths]
+data = "data"
+results = "results"
+manifest = "MANIFEST.json"

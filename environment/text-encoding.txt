@@ -1,0 +1,10 @@
+# Python 3.10; install with the PyTorch cu124 extra index shown in the guide.
+# Sentence-Transformers 3.0.1 supports the loader's local_files_only argument.
+# These are direct dependencies, not a complete transitive lock.
+numpy==2.2.6
+torch==2.6.0+cu124
+transformers==4.40.2
+sentence-transformers==3.0.1
+tokenizers==0.19.1
+safetensors==0.8.0
+huggingface-hub==0.36.2

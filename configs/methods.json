@@ -1,0 +1,2091 @@
+{
+  "schema_version": "1.0",
+  "snapshot_id": "snapshot-40e64d7-phase0",
+  "primary_count": 32,
+  "sensitivity_count": 3,
+  "paper_protocol": "paper-full-gallery-v1",
+  "historical_results_policy": "Preserve all reported metric values; metadata may be relocated and sanitized with source hashes",
+  "methods": [
+    {
+      "id": "random",
+      "label": "random",
+      "aliases": [],
+      "scope": "primary",
+      "family": "random",
+      "model_name": "random",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "accessions"
+      ],
+      "protein_branch_only": false,
+      "pooling": null,
+      "special_token_policy": null,
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "seeded_random",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/eval_random_final.json",
+      "source_result_path": "results/eval_random_final.json",
+      "source_result_sha256": "048fa63dd2aac1b999a2f744ea4f0d733dff9fd547f32cac6704ad87996fa1f0",
+      "source_result_size_bytes": 2977,
+      "cache_path": null,
+      "cache_metadata_path": null,
+      "source_cache_path": null,
+      "source_cache_model": null,
+      "embedding_dimension": null,
+      "source_cache_size_bytes": null,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "mmseqs",
+      "label": "MMseqs2",
+      "aliases": [],
+      "scope": "primary",
+      "family": "mmseqs",
+      "model_name": "mmseqs",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence_search_records"
+      ],
+      "protein_branch_only": false,
+      "pooling": null,
+      "special_token_policy": null,
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "max_pident",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/eval_mmseqs_final.json",
+      "source_result_path": "results/eval_mmseqs_final.json",
+      "source_result_sha256": "9aa9549c9c86e34beb48eeaf7683863f1b3fa8847fa586ac90478019aceb4cc9",
+      "source_result_size_bytes": 3303,
+      "cache_path": null,
+      "cache_metadata_path": null,
+      "source_cache_path": null,
+      "source_cache_model": null,
+      "embedding_dimension": null,
+      "source_cache_size_bytes": null,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "scripts/11b_mmseqs.sh",
+          "sha256": "395da04249df4afdf21a334deaea9f6333785d92b8543c993b3f214fbc13da06"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "foldseek",
+      "label": "Foldseek",
+      "aliases": [],
+      "scope": "primary",
+      "family": "foldseek",
+      "model_name": "foldseek",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "structure_search_records"
+      ],
+      "protein_branch_only": false,
+      "pooling": null,
+      "special_token_policy": null,
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "max_alignment_tm_score",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/eval_foldseek_final.json",
+      "source_result_path": "results/eval_foldseek_final.json",
+      "source_result_sha256": "ad95afe48d62a5d0314526dcdb2f8c36cda5e1cd08d4fdd211b2c4ea08518d83",
+      "source_result_size_bytes": 3280,
+      "cache_path": null,
+      "cache_metadata_path": null,
+      "source_cache_path": null,
+      "source_cache_model": null,
+      "embedding_dimension": null,
+      "source_cache_size_bytes": null,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "scripts/15_run_foldseek_allall.sh",
+          "sha256": "9c5e6f9de5a43bb62038911b0beffbb145dc7c5b3b2a4e55a368857f671667e5"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "esm2_8M",
+      "label": "ESM2-8M",
+      "aliases": [
+        "esm2_t6_8M"
+      ],
+      "scope": "primary",
+      "family": "esm2",
+      "model_name": "esm2_t6_8M",
+      "upstream_model_id": "facebook/esm2_t6_8M_UR50D",
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": false,
+      "pooling": "mean",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/esm2_t6_8M_final.json",
+      "source_result_path": "results/esm2_t6_8M_final.json",
+      "source_result_sha256": "cb90aa83da602864ae64e31121706fdf22d81d6ea814d35f5b08948c3a1cd5e4",
+      "source_result_size_bytes": 3426,
+      "cache_path": "data/embeddings/esm2_t6_8M_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/esm2_8M.json",
+      "source_cache_path": "results/embeddings/esm2_t6_8M_poolfull.npz",
+      "source_cache_model": "esm2_t6_8M",
+      "embedding_dimension": 320,
+      "source_cache_size_bytes": 105675064,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_esm2_baseline.py",
+          "sha256": "1892a0b34fe4867e95c7c1e9a35eb073237e8d64404f0464600ac04c77776353"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "esm2_35M",
+      "label": "ESM2-35M",
+      "aliases": [
+        "esm2_t12_35M"
+      ],
+      "scope": "primary",
+      "family": "esm2",
+      "model_name": "esm2_t12_35M",
+      "upstream_model_id": "facebook/esm2_t12_35M_UR50D",
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": false,
+      "pooling": "mean",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/esm2_t12_35M_final.json",
+      "source_result_path": "results/esm2_t12_35M_final.json",
+      "source_result_sha256": "94db1d9dd14770a09a3e0d75ed7d54d44446347e3f137c2b817c0ef319a85eed",
+      "source_result_size_bytes": 3447,
+      "cache_path": "data/embeddings/esm2_t12_35M_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/esm2_35M.json",
+      "source_cache_path": "results/embeddings/esm2_t12_35M_poolfull.npz",
+      "source_cache_model": "esm2_t12_35M",
+      "embedding_dimension": 480,
+      "source_cache_size_bytes": 158340591,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_esm2_baseline.py",
+          "sha256": "1892a0b34fe4867e95c7c1e9a35eb073237e8d64404f0464600ac04c77776353"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "esm2_150M",
+      "label": "ESM2-150M",
+      "aliases": [
+        "esm2_t30_150M"
+      ],
+      "scope": "primary",
+      "family": "esm2",
+      "model_name": "esm2_t30_150M",
+      "upstream_model_id": "facebook/esm2_t30_150M_UR50D",
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": false,
+      "pooling": "mean",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/esm2_t30_150M_final.json",
+      "source_result_path": "results/esm2_t30_150M_final.json",
+      "source_result_sha256": "43b4972cd0366e36ae558707b41f6cd9d312e06dd3e5025ca5239feab62aa140",
+      "source_result_size_bytes": 3428,
+      "cache_path": "data/embeddings/esm2_t30_150M_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/esm2_150M.json",
+      "source_cache_path": "results/embeddings/esm2_t30_150M_poolfull.npz",
+      "source_cache_model": "esm2_t30_150M",
+      "embedding_dimension": 640,
+      "source_cache_size_bytes": 210872439,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_esm2_baseline.py",
+          "sha256": "1892a0b34fe4867e95c7c1e9a35eb073237e8d64404f0464600ac04c77776353"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "esm2_650M",
+      "label": "ESM2-650M",
+      "aliases": [
+        "esm2_t33_650M"
+      ],
+      "scope": "primary",
+      "family": "esm2",
+      "model_name": "esm2_t33_650M",
+      "upstream_model_id": "facebook/esm2_t33_650M_UR50D",
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": false,
+      "pooling": "mean",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/esm2_t33_650M_final.json",
+      "source_result_path": "results/esm2_t33_650M_final.json",
+      "source_result_sha256": "a1f7abc175817f42820b25df9fc9e2a3e2dc1a4ff2d8fcc509320db5b6a3f5fb",
+      "source_result_size_bytes": 3446,
+      "cache_path": "data/embeddings/esm2_t33_650M_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/esm2_650M.json",
+      "source_cache_path": "results/embeddings/esm2_t33_650M_poolfull.npz",
+      "source_cache_model": "esm2_t33_650M",
+      "embedding_dimension": 1280,
+      "source_cache_size_bytes": 421016393,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_esm2_baseline.py",
+          "sha256": "1892a0b34fe4867e95c7c1e9a35eb073237e8d64404f0464600ac04c77776353"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "esmc_300M",
+      "label": "ESMC-300M",
+      "aliases": [
+        "esmc_300m"
+      ],
+      "scope": "primary",
+      "family": "esmc",
+      "model_name": "esmc_300m",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": "ece28e0985a7b85e32d2c5057a41c85780e2fbb72986101b8473e3f46f79329a",
+      "checkpoint_files": [
+        {
+          "name": "config.json",
+          "sha256": "0d4c14b1e7192175b5ce8bb6c0eaa6b06c02645d49d6708c84fc3c765fe83a04",
+          "size": 340
+        },
+        {
+          "name": "tokenizer.json",
+          "sha256": "8d3447b278176e65fb3ef0224472927bf5fee3be46ea2bd77fad0111423cee1f",
+          "size": 2879
+        },
+        {
+          "name": "tokenizer_config.json",
+          "sha256": "e8d8e40c9f92b334f0272e80bb65ed4043cb9836523cbae899e9859e8cbb8833",
+          "size": 1392
+        },
+        {
+          "name": "special_tokens_map.json",
+          "sha256": "0b7245ec86c8c3aeaf61523ba70dfa79be137e6283f127bd651adc30b4f15c74",
+          "size": 171
+        },
+        {
+          "name": "model.safetensors",
+          "sha256": "0772d8fe64bb25e14fe6f23b80e3c9a7d215d0da3c6cba5bd356d7c0e0bb22cc",
+          "size": 1332036392
+        }
+      ],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": false,
+      "pooling": "mean",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/esmc_fixed/esmc_300m_final.json",
+      "source_result_path": "results/esmc_fixed/esmc_300m_final.json",
+      "source_result_sha256": "64cd05ce4cd555aeab2694ba0065cb95f96298c130cb9ead73b4fff69b4af2e1",
+      "source_result_size_bytes": 7070,
+      "cache_path": "data/embeddings/esmc_v1/esmc_300m_poolfull_mean_max1024_afa39d3fa596.npz",
+      "cache_metadata_path": "data/metadata/caches/esmc_300M.json",
+      "source_cache_path": "results/embeddings/esmc_v1/esmc_300m_poolfull_mean_max1024_afa39d3fa596.npz",
+      "source_cache_model": "esmc_300m",
+      "embedding_dimension": 960,
+      "source_cache_size_bytes": 316268310,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_esm2_baseline.py",
+          "sha256": "1892a0b34fe4867e95c7c1e9a35eb073237e8d64404f0464600ac04c77776353"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "esmc_600M",
+      "label": "ESMC-600M",
+      "aliases": [
+        "esmc_600m"
+      ],
+      "scope": "primary",
+      "family": "esmc",
+      "model_name": "esmc_600m",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": "2e6562039aac3e76c1309ee1fb52b02588b625e06fa89d8495923b81457ca5b0",
+      "checkpoint_files": [
+        {
+          "name": "config.json",
+          "sha256": "d7472be972ebd9f6d3afa659ca35a8080c8e4462813dd9801827329659ee9c43",
+          "size": 341
+        },
+        {
+          "name": "tokenizer.json",
+          "sha256": "8d3447b278176e65fb3ef0224472927bf5fee3be46ea2bd77fad0111423cee1f",
+          "size": 2879
+        },
+        {
+          "name": "tokenizer_config.json",
+          "sha256": "e8d8e40c9f92b334f0272e80bb65ed4043cb9836523cbae899e9859e8cbb8833",
+          "size": 1392
+        },
+        {
+          "name": "special_tokens_map.json",
+          "sha256": "0b7245ec86c8c3aeaf61523ba70dfa79be137e6283f127bd651adc30b4f15c74",
+          "size": 171
+        },
+        {
+          "name": "model.safetensors",
+          "sha256": "e4232c30fd35fe2f57051ec88a703996ac94520580b4b836894207a3d45d9ff8",
+          "size": 2300205696
+        }
+      ],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": false,
+      "pooling": "mean",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/esmc_fixed/esmc_600m_final.json",
+      "source_result_path": "results/esmc_fixed/esmc_600m_final.json",
+      "source_result_sha256": "f93857af1a0f6ebc63390d2233fcf05b6fc4c6dba3f1b9def5828c0c824b25ad",
+      "source_result_size_bytes": 7097,
+      "cache_path": "data/embeddings/esmc_v1/esmc_600m_poolfull_mean_max1024_a845df1b76f1.npz",
+      "cache_metadata_path": "data/metadata/caches/esmc_600M.json",
+      "source_cache_path": "results/embeddings/esmc_v1/esmc_600m_poolfull_mean_max1024_a845df1b76f1.npz",
+      "source_cache_model": "esmc_600m",
+      "embedding_dimension": 1152,
+      "source_cache_size_bytes": 379518687,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_esm2_baseline.py",
+          "sha256": "1892a0b34fe4867e95c7c1e9a35eb073237e8d64404f0464600ac04c77776353"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "esm2_8M_ft",
+      "label": "ESM2-8M-FT",
+      "aliases": [
+        "esm2_t6_8M_ft_cached_uniform_n3500000"
+      ],
+      "scope": "primary",
+      "family": "esm2",
+      "model_name": "esm2_t6_8M_ft_cached_uniform_n3500000",
+      "upstream_model_id": "facebook/esm2_t6_8M_UR50D",
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_backbone_readout_then_trained_projection",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "adapted_train_relations",
+      "result_path": "results/final/esm2_t6_8M_ft_cached_uniform_n3500000_final.json",
+      "source_result_path": "results/esm2_t6_8M_ft_cached_uniform_n3500000_final.json",
+      "source_result_sha256": "73d06ff255d509b2257e4de872415578ad4c5acaffbdfa9c9917d23d074682c3",
+      "source_result_size_bytes": 3822,
+      "cache_path": "data/embeddings/esm2_t6_8M_ft_cached_uniform_n3500000_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/esm2_8M_ft.json",
+      "source_cache_path": "results/embeddings/esm2_t6_8M_ft_cached_uniform_n3500000_poolfull.npz",
+      "source_cache_model": "esm2_t6_8M_ft_cached_uniform_n3500000",
+      "embedding_dimension": 128,
+      "source_cache_size_bytes": 42414347,
+      "checkpoint_path": "data/checkpoints/ft_esm2_t6_8M_cached_uniform_n3500000/best/checkpoint.pt",
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/train/train_contrastive_final.py",
+          "sha256": "7ea402522d21e28a4ef2c4484f49e7418faf226e895a867025b6662c47d51b05"
+        },
+        {
+          "path": "src/train/eval_contrastive_final.py",
+          "sha256": "dc97b8a276240ea24124e277ae209d322211bed1b5fc56643a69fb78412ab348"
+        },
+        {
+          "path": "src/train/contrastive_core.py",
+          "sha256": "9f054bde1e93ccd4189c70e955d715c69ab5bc47f645a8759e3544cbd5eb474b"
+        },
+        {
+          "path": "src/train/backbone_cache.py",
+          "sha256": "8b240c6fd485cbf962fb4d5d0145cc5d1e8e934615828253428a751de0c8d651"
+        },
+        {
+          "path": "src/train/model_factory.py",
+          "sha256": "6ab06ebe9ccfd3b04cce5beb45a602649ec78ccd34e33393e7d1ac277638c036"
+        },
+        {
+          "path": "scripts/run_train_contrastive_final.sh",
+          "sha256": "d6edb6c97e70a3db8b28629367c1e89aea50bc6043ad3a5e4e1dc155706c7d8a"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "esm2_35M_ft",
+      "label": "ESM2-35M-FT",
+      "aliases": [
+        "esm2_t12_35M_ft_cached_uniform_n3500000"
+      ],
+      "scope": "primary",
+      "family": "esm2",
+      "model_name": "esm2_t12_35M_ft_cached_uniform_n3500000",
+      "upstream_model_id": "facebook/esm2_t12_35M_UR50D",
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_backbone_readout_then_trained_projection",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "adapted_train_relations",
+      "result_path": "results/final/esm2_t12_35M_ft_cached_uniform_n3500000_final.json",
+      "source_result_path": "results/esm2_t12_35M_ft_cached_uniform_n3500000_final.json",
+      "source_result_sha256": "8257a977fe9936d82fd3e839a6a9d2cf2945b2fd7a7fec31772ec357248bdb5d",
+      "source_result_size_bytes": 3850,
+      "cache_path": "data/embeddings/esm2_t12_35M_ft_cached_uniform_n3500000_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/esm2_35M_ft.json",
+      "source_cache_path": "results/embeddings/esm2_t12_35M_ft_cached_uniform_n3500000_poolfull.npz",
+      "source_cache_model": "esm2_t12_35M_ft_cached_uniform_n3500000",
+      "embedding_dimension": 128,
+      "source_cache_size_bytes": 42434058,
+      "checkpoint_path": "data/checkpoints/ft_esm2_t12_35M_cached_uniform_n3500000/best/checkpoint.pt",
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/train/train_contrastive_final.py",
+          "sha256": "7ea402522d21e28a4ef2c4484f49e7418faf226e895a867025b6662c47d51b05"
+        },
+        {
+          "path": "src/train/eval_contrastive_final.py",
+          "sha256": "dc97b8a276240ea24124e277ae209d322211bed1b5fc56643a69fb78412ab348"
+        },
+        {
+          "path": "src/train/contrastive_core.py",
+          "sha256": "9f054bde1e93ccd4189c70e955d715c69ab5bc47f645a8759e3544cbd5eb474b"
+        },
+        {
+          "path": "src/train/backbone_cache.py",
+          "sha256": "8b240c6fd485cbf962fb4d5d0145cc5d1e8e934615828253428a751de0c8d651"
+        },
+        {
+          "path": "src/train/model_factory.py",
+          "sha256": "6ab06ebe9ccfd3b04cce5beb45a602649ec78ccd34e33393e7d1ac277638c036"
+        },
+        {
+          "path": "scripts/run_train_contrastive_final.sh",
+          "sha256": "d6edb6c97e70a3db8b28629367c1e89aea50bc6043ad3a5e4e1dc155706c7d8a"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "esm2_150M_ft",
+      "label": "ESM2-150M-FT",
+      "aliases": [
+        "esm2_t30_150M_ft_cached_uniform_n3500000"
+      ],
+      "scope": "primary",
+      "family": "esm2",
+      "model_name": "esm2_t30_150M_ft_cached_uniform_n3500000",
+      "upstream_model_id": "facebook/esm2_t30_150M_UR50D",
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_backbone_readout_then_trained_projection",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "adapted_train_relations",
+      "result_path": "results/final/esm2_t30_150M_ft_cached_uniform_n3500000_final.json",
+      "source_result_path": "results/esm2_t30_150M_ft_cached_uniform_n3500000_final.json",
+      "source_result_sha256": "35c92aff0105bdb33929fe77e84e11ef673cada253d4b4e88e3b00ce6a6898c8",
+      "source_result_size_bytes": 3869,
+      "cache_path": "data/embeddings/esm2_t30_150M_ft_cached_uniform_n3500000_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/esm2_150M_ft.json",
+      "source_cache_path": "results/embeddings/esm2_t30_150M_ft_cached_uniform_n3500000_poolfull.npz",
+      "source_cache_model": "esm2_t30_150M_ft_cached_uniform_n3500000",
+      "embedding_dimension": 128,
+      "source_cache_size_bytes": 42435303,
+      "checkpoint_path": "data/checkpoints/ft_esm2_t30_150M_cached_uniform_n3500000/best/checkpoint.pt",
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/train/train_contrastive_final.py",
+          "sha256": "7ea402522d21e28a4ef2c4484f49e7418faf226e895a867025b6662c47d51b05"
+        },
+        {
+          "path": "src/train/eval_contrastive_final.py",
+          "sha256": "dc97b8a276240ea24124e277ae209d322211bed1b5fc56643a69fb78412ab348"
+        },
+        {
+          "path": "src/train/contrastive_core.py",
+          "sha256": "9f054bde1e93ccd4189c70e955d715c69ab5bc47f645a8759e3544cbd5eb474b"
+        },
+        {
+          "path": "src/train/backbone_cache.py",
+          "sha256": "8b240c6fd485cbf962fb4d5d0145cc5d1e8e934615828253428a751de0c8d651"
+        },
+        {
+          "path": "src/train/model_factory.py",
+          "sha256": "6ab06ebe9ccfd3b04cce5beb45a602649ec78ccd34e33393e7d1ac277638c036"
+        },
+        {
+          "path": "scripts/run_train_contrastive_final.sh",
+          "sha256": "d6edb6c97e70a3db8b28629367c1e89aea50bc6043ad3a5e4e1dc155706c7d8a"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "esm2_650M_ft",
+      "label": "ESM2-650M-FT",
+      "aliases": [
+        "esm2_t33_650M_ft_cached_uniform_n3500000"
+      ],
+      "scope": "primary",
+      "family": "esm2",
+      "model_name": "esm2_t33_650M_ft_cached_uniform_n3500000",
+      "upstream_model_id": "facebook/esm2_t33_650M_UR50D",
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_backbone_readout_then_trained_projection",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "adapted_train_relations",
+      "result_path": "results/final/esm2_t33_650M_ft_cached_uniform_n3500000_final.json",
+      "source_result_path": "results/esm2_t33_650M_ft_cached_uniform_n3500000_final.json",
+      "source_result_sha256": "f3a14c15ec3c4dba3e773abacffee3f693f1760eb35443a4e94966aaffd63a3e",
+      "source_result_size_bytes": 3850,
+      "cache_path": "data/embeddings/esm2_t33_650M_ft_cached_uniform_n3500000_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/esm2_650M_ft.json",
+      "source_cache_path": "results/embeddings/esm2_t33_650M_ft_cached_uniform_n3500000_poolfull.npz",
+      "source_cache_model": "esm2_t33_650M_ft_cached_uniform_n3500000",
+      "embedding_dimension": 128,
+      "source_cache_size_bytes": 42444614,
+      "checkpoint_path": "data/checkpoints/ft_esm2_t33_650M_cached_uniform_n3500000/best/checkpoint.pt",
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/train/train_contrastive_final.py",
+          "sha256": "7ea402522d21e28a4ef2c4484f49e7418faf226e895a867025b6662c47d51b05"
+        },
+        {
+          "path": "src/train/eval_contrastive_final.py",
+          "sha256": "dc97b8a276240ea24124e277ae209d322211bed1b5fc56643a69fb78412ab348"
+        },
+        {
+          "path": "src/train/contrastive_core.py",
+          "sha256": "9f054bde1e93ccd4189c70e955d715c69ab5bc47f645a8759e3544cbd5eb474b"
+        },
+        {
+          "path": "src/train/backbone_cache.py",
+          "sha256": "8b240c6fd485cbf962fb4d5d0145cc5d1e8e934615828253428a751de0c8d651"
+        },
+        {
+          "path": "src/train/model_factory.py",
+          "sha256": "6ab06ebe9ccfd3b04cce5beb45a602649ec78ccd34e33393e7d1ac277638c036"
+        },
+        {
+          "path": "scripts/run_train_contrastive_final.sh",
+          "sha256": "d6edb6c97e70a3db8b28629367c1e89aea50bc6043ad3a5e4e1dc155706c7d8a"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "esmc_300M_ft",
+      "label": "ESMC-300M-FT",
+      "aliases": [
+        "esmc_300m_ft_cached_uniform_n3500000"
+      ],
+      "scope": "primary",
+      "family": "esmc",
+      "model_name": "esmc_300m_ft_cached_uniform_n3500000",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": "ece28e0985a7b85e32d2c5057a41c85780e2fbb72986101b8473e3f46f79329a",
+      "checkpoint_files": [
+        {
+          "name": "config.json",
+          "sha256": "0d4c14b1e7192175b5ce8bb6c0eaa6b06c02645d49d6708c84fc3c765fe83a04",
+          "size": 340
+        },
+        {
+          "name": "tokenizer.json",
+          "sha256": "8d3447b278176e65fb3ef0224472927bf5fee3be46ea2bd77fad0111423cee1f",
+          "size": 2879
+        },
+        {
+          "name": "tokenizer_config.json",
+          "sha256": "e8d8e40c9f92b334f0272e80bb65ed4043cb9836523cbae899e9859e8cbb8833",
+          "size": 1392
+        },
+        {
+          "name": "special_tokens_map.json",
+          "sha256": "0b7245ec86c8c3aeaf61523ba70dfa79be137e6283f127bd651adc30b4f15c74",
+          "size": 171
+        },
+        {
+          "name": "model.safetensors",
+          "sha256": "0772d8fe64bb25e14fe6f23b80e3c9a7d215d0da3c6cba5bd356d7c0e0bb22cc",
+          "size": 1332036392
+        }
+      ],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_backbone_readout_then_trained_projection",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "adapted_train_relations",
+      "result_path": "results/final/esmc_fixed/esmc_300m_ft_cached_uniform_n3500000_final.json",
+      "source_result_path": "results/esmc_fixed/esmc_300m_ft_cached_uniform_n3500000_final.json",
+      "source_result_sha256": "d62bbf860d55b373c8280dbad518b79181811472ad085499bd91beb9eb31fd36",
+      "source_result_size_bytes": 9181,
+      "cache_path": "data/embeddings/esmc_v1/esmc_300m_ft_cached_uniform_n3500000_poolfull_mean_max1024_97fcb053801a.npz",
+      "cache_metadata_path": "data/metadata/caches/esmc_300M_ft.json",
+      "source_cache_path": "results/embeddings/esmc_v1/esmc_300m_ft_cached_uniform_n3500000_poolfull_mean_max1024_97fcb053801a.npz",
+      "source_cache_model": "esmc_300m_ft_cached_uniform_n3500000",
+      "embedding_dimension": 128,
+      "source_cache_size_bytes": 42367020,
+      "checkpoint_path": "data/checkpoints/esmc_fixed/ft_esmc_300m_cached_uniform_n3500000/best/checkpoint.pt",
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/train/train_contrastive_final.py",
+          "sha256": "7ea402522d21e28a4ef2c4484f49e7418faf226e895a867025b6662c47d51b05"
+        },
+        {
+          "path": "src/train/eval_contrastive_final.py",
+          "sha256": "dc97b8a276240ea24124e277ae209d322211bed1b5fc56643a69fb78412ab348"
+        },
+        {
+          "path": "src/train/contrastive_core.py",
+          "sha256": "9f054bde1e93ccd4189c70e955d715c69ab5bc47f645a8759e3544cbd5eb474b"
+        },
+        {
+          "path": "src/train/backbone_cache.py",
+          "sha256": "8b240c6fd485cbf962fb4d5d0145cc5d1e8e934615828253428a751de0c8d651"
+        },
+        {
+          "path": "src/train/model_factory.py",
+          "sha256": "6ab06ebe9ccfd3b04cce5beb45a602649ec78ccd34e33393e7d1ac277638c036"
+        },
+        {
+          "path": "scripts/run_train_contrastive_final.sh",
+          "sha256": "d6edb6c97e70a3db8b28629367c1e89aea50bc6043ad3a5e4e1dc155706c7d8a"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "esmc_600M_ft",
+      "label": "ESMC-600M-FT",
+      "aliases": [
+        "esmc_600m_ft_cached_uniform_n3500000"
+      ],
+      "scope": "primary",
+      "family": "esmc",
+      "model_name": "esmc_600m_ft_cached_uniform_n3500000",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": "2e6562039aac3e76c1309ee1fb52b02588b625e06fa89d8495923b81457ca5b0",
+      "checkpoint_files": [
+        {
+          "name": "config.json",
+          "sha256": "d7472be972ebd9f6d3afa659ca35a8080c8e4462813dd9801827329659ee9c43",
+          "size": 341
+        },
+        {
+          "name": "tokenizer.json",
+          "sha256": "8d3447b278176e65fb3ef0224472927bf5fee3be46ea2bd77fad0111423cee1f",
+          "size": 2879
+        },
+        {
+          "name": "tokenizer_config.json",
+          "sha256": "e8d8e40c9f92b334f0272e80bb65ed4043cb9836523cbae899e9859e8cbb8833",
+          "size": 1392
+        },
+        {
+          "name": "special_tokens_map.json",
+          "sha256": "0b7245ec86c8c3aeaf61523ba70dfa79be137e6283f127bd651adc30b4f15c74",
+          "size": 171
+        },
+        {
+          "name": "model.safetensors",
+          "sha256": "e4232c30fd35fe2f57051ec88a703996ac94520580b4b836894207a3d45d9ff8",
+          "size": 2300205696
+        }
+      ],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_backbone_readout_then_trained_projection",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "adapted_train_relations",
+      "result_path": "results/final/esmc_fixed/esmc_600m_ft_cached_uniform_n3500000_final.json",
+      "source_result_path": "results/esmc_fixed/esmc_600m_ft_cached_uniform_n3500000_final.json",
+      "source_result_sha256": "90db2a404db1dd0d455488c27fbacde427b9f2713320ce61e2fe588c9a7db9cf",
+      "source_result_size_bytes": 9196,
+      "cache_path": "data/embeddings/esmc_v1/esmc_600m_ft_cached_uniform_n3500000_poolfull_mean_max1024_9763d81de5b5.npz",
+      "cache_metadata_path": "data/metadata/caches/esmc_600M_ft.json",
+      "source_cache_path": "results/embeddings/esmc_v1/esmc_600m_ft_cached_uniform_n3500000_poolfull_mean_max1024_9763d81de5b5.npz",
+      "source_cache_model": "esmc_600m_ft_cached_uniform_n3500000",
+      "embedding_dimension": 128,
+      "source_cache_size_bytes": 42370918,
+      "checkpoint_path": "data/checkpoints/esmc_fixed/ft_esmc_600m_cached_uniform_n3500000/best/checkpoint.pt",
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/train/train_contrastive_final.py",
+          "sha256": "7ea402522d21e28a4ef2c4484f49e7418faf226e895a867025b6662c47d51b05"
+        },
+        {
+          "path": "src/train/eval_contrastive_final.py",
+          "sha256": "dc97b8a276240ea24124e277ae209d322211bed1b5fc56643a69fb78412ab348"
+        },
+        {
+          "path": "src/train/contrastive_core.py",
+          "sha256": "9f054bde1e93ccd4189c70e955d715c69ab5bc47f645a8759e3544cbd5eb474b"
+        },
+        {
+          "path": "src/train/backbone_cache.py",
+          "sha256": "8b240c6fd485cbf962fb4d5d0145cc5d1e8e934615828253428a751de0c8d651"
+        },
+        {
+          "path": "src/train/model_factory.py",
+          "sha256": "6ab06ebe9ccfd3b04cce5beb45a602649ec78ccd34e33393e7d1ac277638c036"
+        },
+        {
+          "path": "scripts/run_train_contrastive_final.sh",
+          "sha256": "d6edb6c97e70a3db8b28629367c1e89aea50bc6043ad3a5e4e1dc155706c7d8a"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "saprot_35M",
+      "label": "SaProt-35M",
+      "aliases": [
+        "SaProt_35M_AF2"
+      ],
+      "scope": "primary",
+      "family": "saprot",
+      "model_name": "SaProt_35M_AF2",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence",
+        "3di"
+      ],
+      "protein_branch_only": false,
+      "pooling": "mean",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/SaProt_35M_AF2_final.json",
+      "source_result_path": "results/SaProt_35M_AF2_final.json",
+      "source_result_sha256": "aa8c252b7b4d80884359eda9146675ef5073776352544be7a7ae6003720b62e2",
+      "source_result_size_bytes": 3443,
+      "cache_path": "data/embeddings/SaProt_35M_AF2_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/saprot_35M.json",
+      "source_cache_path": "results/embeddings/SaProt_35M_AF2_poolfull.npz",
+      "source_cache_model": "SaProt_35M_AF2",
+      "embedding_dimension": 480,
+      "source_cache_size_bytes": 158505691,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_esm2_baseline.py",
+          "sha256": "1892a0b34fe4867e95c7c1e9a35eb073237e8d64404f0464600ac04c77776353"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "saprot_650M",
+      "label": "SaProt-650M",
+      "aliases": [
+        "SaProt_650M_AF2"
+      ],
+      "scope": "primary",
+      "family": "saprot",
+      "model_name": "SaProt_650M_AF2",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence",
+        "3di"
+      ],
+      "protein_branch_only": false,
+      "pooling": "mean",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/SaProt_650M_AF2_final.json",
+      "source_result_path": "results/SaProt_650M_AF2_final.json",
+      "source_result_sha256": "e5cf170026b89c51d768346d0bc73f6e3591a350e4a5a1c15f47f9f09c3fb2d7",
+      "source_result_size_bytes": 3447,
+      "cache_path": "data/embeddings/SaProt_650M_AF2_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/saprot_650M.json",
+      "source_cache_path": "results/embeddings/SaProt_650M_AF2_poolfull.npz",
+      "source_cache_model": "SaProt_650M_AF2",
+      "embedding_dimension": 1280,
+      "source_cache_size_bytes": 422028565,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_esm2_baseline.py",
+          "sha256": "1892a0b34fe4867e95c7c1e9a35eb073237e8d64404f0464600ac04c77776353"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "saprot_35M_ft",
+      "label": "SaProt-35M-FT",
+      "aliases": [
+        "SaProt_35M_AF2_ft_cached_uniform_n3500000"
+      ],
+      "scope": "primary",
+      "family": "saprot",
+      "model_name": "SaProt_35M_AF2_ft_cached_uniform_n3500000",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence",
+        "3di"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_backbone_readout_then_trained_projection",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "adapted_train_relations",
+      "result_path": "results/final/SaProt_35M_AF2_ft_cached_uniform_n3500000_final.json",
+      "source_result_path": "results/SaProt_35M_AF2_ft_cached_uniform_n3500000_final.json",
+      "source_result_sha256": "f9b43b7360f5a251d0551b8aa4b1c97c5a3f8f22635d2218dc275f51777a1c53",
+      "source_result_size_bytes": 3848,
+      "cache_path": "data/embeddings/SaProt_35M_AF2_ft_cached_uniform_n3500000_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/saprot_35M_ft.json",
+      "source_cache_path": "results/embeddings/SaProt_35M_AF2_ft_cached_uniform_n3500000_poolfull.npz",
+      "source_cache_model": "SaProt_35M_AF2_ft_cached_uniform_n3500000",
+      "embedding_dimension": 128,
+      "source_cache_size_bytes": 42530895,
+      "checkpoint_path": "data/checkpoints/ft_SaProt_35M_AF2_cached_uniform_n3500000/best/checkpoint.pt",
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/train/train_contrastive_final.py",
+          "sha256": "7ea402522d21e28a4ef2c4484f49e7418faf226e895a867025b6662c47d51b05"
+        },
+        {
+          "path": "src/train/eval_contrastive_final.py",
+          "sha256": "dc97b8a276240ea24124e277ae209d322211bed1b5fc56643a69fb78412ab348"
+        },
+        {
+          "path": "src/train/contrastive_core.py",
+          "sha256": "9f054bde1e93ccd4189c70e955d715c69ab5bc47f645a8759e3544cbd5eb474b"
+        },
+        {
+          "path": "src/train/backbone_cache.py",
+          "sha256": "8b240c6fd485cbf962fb4d5d0145cc5d1e8e934615828253428a751de0c8d651"
+        },
+        {
+          "path": "src/train/model_factory.py",
+          "sha256": "6ab06ebe9ccfd3b04cce5beb45a602649ec78ccd34e33393e7d1ac277638c036"
+        },
+        {
+          "path": "scripts/run_train_contrastive_final.sh",
+          "sha256": "d6edb6c97e70a3db8b28629367c1e89aea50bc6043ad3a5e4e1dc155706c7d8a"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "saprot_650M_ft",
+      "label": "SaProt-650M-FT",
+      "aliases": [
+        "SaProt_650M_AF2_ft_cached_uniform_n3500000"
+      ],
+      "scope": "primary",
+      "family": "saprot",
+      "model_name": "SaProt_650M_AF2_ft_cached_uniform_n3500000",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence",
+        "3di"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_backbone_readout_then_trained_projection",
+      "special_token_policy": "all_nonpadding_tokens_including_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "adapted_train_relations",
+      "result_path": "results/final/SaProt_650M_AF2_ft_cached_uniform_n3500000_final.json",
+      "source_result_path": "results/SaProt_650M_AF2_ft_cached_uniform_n3500000_final.json",
+      "source_result_sha256": "cf218d03702119b2ade36a5a332504b40d007fefb0ba7c7f90b2549cbfd2a5ae",
+      "source_result_size_bytes": 3876,
+      "cache_path": "data/embeddings/SaProt_650M_AF2_ft_cached_uniform_n3500000_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/saprot_650M_ft.json",
+      "source_cache_path": "results/embeddings/SaProt_650M_AF2_ft_cached_uniform_n3500000_poolfull.npz",
+      "source_cache_model": "SaProt_650M_AF2_ft_cached_uniform_n3500000",
+      "embedding_dimension": 128,
+      "source_cache_size_bytes": 42524843,
+      "checkpoint_path": "data/checkpoints/ft_SaProt_650M_AF2_cached_uniform_n3500000/best/checkpoint.pt",
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/train/train_contrastive_final.py",
+          "sha256": "7ea402522d21e28a4ef2c4484f49e7418faf226e895a867025b6662c47d51b05"
+        },
+        {
+          "path": "src/train/eval_contrastive_final.py",
+          "sha256": "dc97b8a276240ea24124e277ae209d322211bed1b5fc56643a69fb78412ab348"
+        },
+        {
+          "path": "src/train/contrastive_core.py",
+          "sha256": "9f054bde1e93ccd4189c70e955d715c69ab5bc47f645a8759e3544cbd5eb474b"
+        },
+        {
+          "path": "src/train/backbone_cache.py",
+          "sha256": "8b240c6fd485cbf962fb4d5d0145cc5d1e8e934615828253428a751de0c8d651"
+        },
+        {
+          "path": "src/train/model_factory.py",
+          "sha256": "6ab06ebe9ccfd3b04cce5beb45a602649ec78ccd34e33393e7d1ac277638c036"
+        },
+        {
+          "path": "scripts/run_train_contrastive_final.sh",
+          "sha256": "d6edb6c97e70a3db8b28629367c1e89aea50bc6043ad3a5e4e1dc155706c7d8a"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "protrek_35m",
+      "label": "ProTrek-35M",
+      "aliases": [],
+      "scope": "primary",
+      "family": "protrek",
+      "model_name": "protrek_35m",
+      "upstream_model_id": "westlake-repl/ProTrek_35M",
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": true,
+      "pooling": "cls_projection_l2",
+      "special_token_policy": "first_token_before_projection",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/protrek_35m_final.json",
+      "source_result_path": "results/protrek_35m_final.json",
+      "source_result_sha256": "52164a6fc4bfb46e8efca2367bbd4a466c66d636928d75c122f5e489f9a11b04",
+      "source_result_size_bytes": 3406,
+      "cache_path": "data/embeddings/protrek_35m_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/protrek_35m.json",
+      "source_cache_path": "results/embeddings/protrek_35m_poolfull.npz",
+      "source_cache_model": "ProTrek_35M",
+      "embedding_dimension": 1024,
+      "source_cache_size_bytes": 337572143,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_protrek_baseline.py",
+          "sha256": "7a6c18f078a88a972dc4442e7790c31146562e6230d1a7577770580ca11d9093"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "protrek_650m",
+      "label": "ProTrek-650M",
+      "aliases": [],
+      "scope": "primary",
+      "family": "protrek",
+      "model_name": "protrek_650m",
+      "upstream_model_id": "westlake-repl/ProTrek_650M",
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": true,
+      "pooling": "cls_projection_l2",
+      "special_token_policy": "first_token_before_projection",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/protrek_650m_final.json",
+      "source_result_path": "results/protrek_650m_final.json",
+      "source_result_sha256": "dbadb816386e251862709f6bc459052388fc1561a1b94900a56b0fe2cf59b35a",
+      "source_result_size_bytes": 3404,
+      "cache_path": "data/embeddings/protrek_650m_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/protrek_650m.json",
+      "source_cache_path": "results/embeddings/protrek_650m_poolfull.npz",
+      "source_cache_model": "ProTrek_650M",
+      "embedding_dimension": 1024,
+      "source_cache_size_bytes": 337699561,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_protrek_baseline.py",
+          "sha256": "7a6c18f078a88a972dc4442e7790c31146562e6230d1a7577770580ca11d9093"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "protst_esm1b",
+      "label": "ProtST-esm1b",
+      "aliases": [],
+      "scope": "primary",
+      "family": "protst",
+      "model_name": "protst_esm1b",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": true,
+      "pooling": "residue_mean_projection",
+      "special_token_policy": "exclude_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/protst_esm1b_final.json",
+      "source_result_path": "results/protst_esm1b_final.json",
+      "source_result_sha256": "40a8b1e7051788bb5336beac6e038d0c3504065fc9fb19a5019120dabddcd777",
+      "source_result_size_bytes": 3412,
+      "cache_path": "data/embeddings/protst_esm1b_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/protst_esm1b.json",
+      "source_cache_path": "results/embeddings/protst_esm1b_poolfull.npz",
+      "source_cache_model": "protst_esm1b",
+      "embedding_dimension": 512,
+      "source_cache_size_bytes": 168994031,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_protst_baseline.py",
+          "sha256": "922df3712c2c89a8ee5dd5c22984af1ef964d6aa87535d940037d25a909f542e"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "protst_esm2",
+      "label": "ProtST-esm2",
+      "aliases": [],
+      "scope": "primary",
+      "family": "protst",
+      "model_name": "protst_esm2",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": true,
+      "pooling": "residue_mean_projection",
+      "special_token_policy": "exclude_bos_eos",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/protst_esm2_final.json",
+      "source_result_path": "results/protst_esm2_final.json",
+      "source_result_sha256": "50d559b5f2d208b8c584fdc7e65a5d2f8e8fc0960f87463690b2a092fb193a77",
+      "source_result_size_bytes": 3387,
+      "cache_path": "data/embeddings/protst_esm2_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/protst_esm2.json",
+      "source_cache_path": "results/embeddings/protst_esm2_poolfull.npz",
+      "source_cache_model": "protst_esm2",
+      "embedding_dimension": 512,
+      "source_cache_size_bytes": 169292562,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_protst_baseline.py",
+          "sha256": "922df3712c2c89a8ee5dd5c22984af1ef964d6aa87535d940037d25a909f542e"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "protst_protbert",
+      "label": "ProtST-protbert",
+      "aliases": [],
+      "scope": "primary",
+      "family": "protst",
+      "model_name": "protst_protbert",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": true,
+      "pooling": "pooler_projection",
+      "special_token_policy": "BERT_pooler",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/protst_protbert_final.json",
+      "source_result_path": "results/protst_protbert_final.json",
+      "source_result_sha256": "21799312595165fbea2ffc870e5dc40bdbf36ca98c19a3611c5e074a9e288b7f",
+      "source_result_size_bytes": 3423,
+      "cache_path": "data/embeddings/protst_protbert_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/protst_protbert.json",
+      "source_cache_path": "results/embeddings/protst_protbert_poolfull.npz",
+      "source_cache_model": "protst_protbert",
+      "embedding_dimension": 512,
+      "source_cache_size_bytes": 167619918,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_protst_baseline.py",
+          "sha256": "922df3712c2c89a8ee5dd5c22984af1ef964d6aa87535d940037d25a909f542e"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "proteindt_infonce",
+      "label": "ProteinDT-InfoNCE",
+      "aliases": [
+        "proteindt_InfoNCE"
+      ],
+      "scope": "primary",
+      "family": "proteindt",
+      "model_name": "proteindt_InfoNCE",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": true,
+      "pooling": "pooler_projection",
+      "special_token_policy": "BERT_pooler",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/proteindt_InfoNCE_final.json",
+      "source_result_path": "results/proteindt_InfoNCE_final.json",
+      "source_result_sha256": "09e4426c7855e64076ef666b0c7cf51f31b3c9b61e3b3bdd7ae09054de5e5637",
+      "source_result_size_bytes": 3451,
+      "cache_path": "data/embeddings/proteindt_InfoNCE_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/proteindt_infonce.json",
+      "source_cache_path": "results/embeddings/proteindt_InfoNCE_poolfull.npz",
+      "source_cache_model": "proteindt_InfoNCE",
+      "embedding_dimension": 256,
+      "source_cache_size_bytes": 53233227,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_proteindt_baseline.py",
+          "sha256": "a70187a279a4142f529f7cfdd23597a4c7019403e844212ff9a1d96235963abd"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "proteindt_ebm1",
+      "label": "ProteinDT-EBM-NCE-1",
+      "aliases": [
+        "proteindt_EBM_NCE_1"
+      ],
+      "scope": "primary",
+      "family": "proteindt",
+      "model_name": "proteindt_EBM_NCE_1",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": true,
+      "pooling": "pooler_projection",
+      "special_token_policy": "BERT_pooler",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/proteindt_EBM_NCE_1_final.json",
+      "source_result_path": "results/proteindt_EBM_NCE_1_final.json",
+      "source_result_sha256": "3cf4d5124568505079b07ab3b3474e07c5f539c6926200b979a0234c8b31dada",
+      "source_result_size_bytes": 3475,
+      "cache_path": "data/embeddings/proteindt_EBM_NCE_1_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/proteindt_ebm1.json",
+      "source_cache_path": "results/embeddings/proteindt_EBM_NCE_1_poolfull.npz",
+      "source_cache_model": "proteindt_EBM_NCE_1",
+      "embedding_dimension": 256,
+      "source_cache_size_bytes": 53746478,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_proteindt_baseline.py",
+          "sha256": "a70187a279a4142f529f7cfdd23597a4c7019403e844212ff9a1d96235963abd"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "proteindt_ebm2",
+      "label": "ProteinDT-EBM-NCE-2",
+      "aliases": [
+        "proteindt_EBM_NCE_2"
+      ],
+      "scope": "primary",
+      "family": "proteindt",
+      "model_name": "proteindt_EBM_NCE_2",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "sequence"
+      ],
+      "protein_branch_only": true,
+      "pooling": "pooler_projection",
+      "special_token_policy": "BERT_pooler",
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/proteindt_EBM_NCE_2_final.json",
+      "source_result_path": "results/proteindt_EBM_NCE_2_final.json",
+      "source_result_sha256": "2fa6d34b7b9b006202b66a9e0c6ece5f9a613065af2821324f8c0fff7c29d974",
+      "source_result_size_bytes": 3474,
+      "cache_path": "data/embeddings/proteindt_EBM_NCE_2_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/proteindt_ebm2.json",
+      "source_cache_path": "results/embeddings/proteindt_EBM_NCE_2_poolfull.npz",
+      "source_cache_model": "proteindt_EBM_NCE_2",
+      "embedding_dimension": 256,
+      "source_cache_size_bytes": 52913253,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_proteindt_baseline.py",
+          "sha256": "a70187a279a4142f529f7cfdd23597a4c7019403e844212ff9a1d96235963abd"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "evolla_minilm",
+      "label": "Evolla-10B-DPO",
+      "aliases": [
+        "evolla_10B_dpo_all-MiniLM-L6-v2"
+      ],
+      "scope": "primary",
+      "family": "text",
+      "model_name": "evolla_10B_dpo_all-MiniLM-L6-v2",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "function_text"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_text_encoder_readout",
+      "special_token_policy": null,
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/evolla_10B_dpo_all-MiniLM-L6-v2_final.json",
+      "source_result_path": "results/evolla_10B_dpo_all-MiniLM-L6-v2_final.json",
+      "source_result_sha256": "fa208537d49487ff20b5754cdc9e592c5db38b6273ebd32d7a1a6bf224e6c9d6",
+      "source_result_size_bytes": 3500,
+      "cache_path": "data/embeddings/evolla_answers_all-MiniLM-L6-v2_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/evolla_minilm.json",
+      "source_cache_path": null,
+      "source_cache_model": null,
+      "embedding_dimension": 384,
+      "source_cache_size_bytes": 127109755,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_evolla_generate.py",
+          "sha256": "0a835335e7271ab59cadeaafa6f0703c2ede677512c62a507f87633262c7bc62"
+        },
+        {
+          "path": "src/eval/run_evolla_eval.py",
+          "sha256": "e2806d005bb93737bc32b63102df6d88c24552119b4d1704f72e9d21c30533e5"
+        },
+        {
+          "path": "scripts/run_evolla_baseline.sh",
+          "sha256": "8d51af254e0262d3ed2ee77ba03c6b067800c7badea257ffc3ce8c210d6de2dc"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "prot2text_v2",
+      "label": "Prot2Text-V2",
+      "aliases": [],
+      "scope": "primary",
+      "family": "text",
+      "model_name": "prot2text_v2",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "function_text"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_text_encoder_readout",
+      "special_token_policy": null,
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/prot2text_v2_final.json",
+      "source_result_path": "results/prot2text_v2_final.json",
+      "source_result_sha256": "26b7ec9c68f14793fc40399e71e46f46fb86877277809df6d7936a6697ea5e16",
+      "source_result_size_bytes": 3552,
+      "cache_path": "data/embeddings/prot2text_v2_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/prot2text_v2.json",
+      "source_cache_path": null,
+      "source_cache_model": null,
+      "embedding_dimension": 384,
+      "source_cache_size_bytes": 118462742,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_prot2text_v2_generate.py",
+          "sha256": "66c5de7e6c87bba0c6987ce16a4e5f5f501d59940e484c2c39ce0e0311d96e23"
+        },
+        {
+          "path": "src/eval/run_text_embed_baseline.py",
+          "sha256": "5a6d7907fe2eb21a0831e30f7225837e4238dd3460b38aa9bb7eb039cfd94136"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "instructbiomol",
+      "label": "InstructBioMol",
+      "aliases": [],
+      "scope": "primary",
+      "family": "text",
+      "model_name": "instructbiomol",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "function_text"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_text_encoder_readout",
+      "special_token_policy": null,
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/instructbiomol_final.json",
+      "source_result_path": "results/instructbiomol_final.json",
+      "source_result_sha256": "14f6aea6478fc63ed4d9aff3457acd89120ad94d060f2efd1d0cadd28f78b571",
+      "source_result_size_bytes": 3519,
+      "cache_path": "data/embeddings/instructbiomol_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/instructbiomol.json",
+      "source_cache_path": null,
+      "source_cache_model": null,
+      "embedding_dimension": 384,
+      "source_cache_size_bytes": 119376086,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "scripts/prepare_instructbiomol_dataset.py",
+          "sha256": "c0fac36514b8a6b8359b857d2a4c18cbfa83efd816eab50797e64eef13404e9a"
+        },
+        {
+          "path": "scripts/convert_instructbiomol_generate.py",
+          "sha256": "144edd733e1619925d8c231b746dd8f415765868d97b885670da01ca9d18ffbc"
+        },
+        {
+          "path": "src/eval/run_text_embed_baseline.py",
+          "sha256": "5a6d7907fe2eb21a0831e30f7225837e4238dd3460b38aa9bb7eb039cfd94136"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "interproscan",
+      "label": "InterProScan",
+      "aliases": [
+        "interproscan_text"
+      ],
+      "scope": "primary",
+      "family": "text",
+      "model_name": "interproscan_text",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "function_text"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_text_encoder_readout",
+      "special_token_policy": null,
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "annotation_reference",
+      "result_path": "results/final/interproscan_text_final.json",
+      "source_result_path": "results/interproscan_text_final.json",
+      "source_result_sha256": "57e053cccffc48672bca45e556d2f8c99227019d0cb5ab1ccf4cfdeaad895eda",
+      "source_result_size_bytes": 3550,
+      "cache_path": "data/embeddings/interproscan_text_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/interproscan.json",
+      "source_cache_path": null,
+      "source_cache_model": null,
+      "embedding_dimension": 384,
+      "source_cache_size_bytes": 124082126,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/extract_interproscan_text.py",
+          "sha256": "0936fea6b620e3805fbd98314fce5dc47047978b13d42270d56c94b32bfb6f1e"
+        },
+        {
+          "path": "src/eval/run_text_embed_baseline.py",
+          "sha256": "5a6d7907fe2eb21a0831e30f7225837e4238dd3460b38aa9bb7eb039cfd94136"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "swissprot",
+      "label": "Swiss-Prot",
+      "aliases": [
+        "swissprot_text"
+      ],
+      "scope": "primary",
+      "family": "text",
+      "model_name": "swissprot_text",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "function_text"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_text_encoder_readout",
+      "special_token_policy": null,
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "annotation_reference",
+      "result_path": "results/final/swissprot_text_final.json",
+      "source_result_path": "results/swissprot_text_final.json",
+      "source_result_sha256": "2471c8ec9698dfb241466636f2ed1831532444a45d7952cf4dd99b6067710124",
+      "source_result_size_bytes": 3490,
+      "cache_path": "data/embeddings/swissprot_text_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/swissprot.json",
+      "source_cache_path": null,
+      "source_cache_model": null,
+      "embedding_dimension": 384,
+      "source_cache_size_bytes": 126909485,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/extract_swissprot_text.py",
+          "sha256": "1b033e0411911241dc57bd304b798700c82b1614b11b6cfb084a7fe293913bd2"
+        },
+        {
+          "path": "src/eval/run_text_embed_baseline.py",
+          "sha256": "5a6d7907fe2eb21a0831e30f7225837e4238dd3460b38aa9bb7eb039cfd94136"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "evolla_jasper",
+      "label": "Evolla + Jasper",
+      "aliases": [
+        "evolla_10B_dpo_Jasper-Token-Compression-600M"
+      ],
+      "scope": "text_sensitivity",
+      "family": "text",
+      "model_name": "evolla_10B_dpo_Jasper-Token-Compression-600M",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "function_text"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_text_encoder_readout",
+      "special_token_policy": null,
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/evolla_10B_dpo_Jasper-Token-Compression-600M_final.json",
+      "source_result_path": "results/evolla_10B_dpo_Jasper-Token-Compression-600M_final.json",
+      "source_result_sha256": "f8af1caf22072d8e5977ee1cbe92f51476dd283264e293f3144c313d3cf7b9c5",
+      "source_result_size_bytes": 3546,
+      "cache_path": "data/embeddings/evolla_answers_Jasper-Token-Compression-600M_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/evolla_jasper.json",
+      "source_cache_path": null,
+      "source_cache_model": null,
+      "embedding_dimension": 2048,
+      "source_cache_size_bytes": 678434857,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_evolla_generate.py",
+          "sha256": "0a835335e7271ab59cadeaafa6f0703c2ede677512c62a507f87633262c7bc62"
+        },
+        {
+          "path": "src/eval/run_evolla_eval.py",
+          "sha256": "e2806d005bb93737bc32b63102df6d88c24552119b4d1704f72e9d21c30533e5"
+        },
+        {
+          "path": "scripts/run_evolla_baseline.sh",
+          "sha256": "8d51af254e0262d3ed2ee77ba03c6b067800c7badea257ffc3ce8c210d6de2dc"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "evolla_qzhou",
+      "label": "Evolla + QZhou",
+      "aliases": [
+        "evolla_10B_dpo_QZhou-Embedding"
+      ],
+      "scope": "text_sensitivity",
+      "family": "text",
+      "model_name": "evolla_10B_dpo_QZhou-Embedding",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "function_text"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_text_encoder_readout",
+      "special_token_policy": null,
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/evolla_10B_dpo_QZhou-Embedding_final.json",
+      "source_result_path": "results/evolla_10B_dpo_QZhou-Embedding_final.json",
+      "source_result_sha256": "d21ff373d48d3a2a769645d4d6aa33b1ca70379e35f1661fd1f0b07bd12447fa",
+      "source_result_size_bytes": 3497,
+      "cache_path": "data/embeddings/evolla_answers_QZhou-Embedding_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/evolla_qzhou.json",
+      "source_cache_path": null,
+      "source_cache_model": null,
+      "embedding_dimension": 3584,
+      "source_cache_size_bytes": 1188567795,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_evolla_generate.py",
+          "sha256": "0a835335e7271ab59cadeaafa6f0703c2ede677512c62a507f87633262c7bc62"
+        },
+        {
+          "path": "src/eval/run_evolla_eval.py",
+          "sha256": "e2806d005bb93737bc32b63102df6d88c24552119b4d1704f72e9d21c30533e5"
+        },
+        {
+          "path": "scripts/run_evolla_baseline.sh",
+          "sha256": "8d51af254e0262d3ed2ee77ba03c6b067800c7badea257ffc3ce8c210d6de2dc"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    },
+    {
+      "id": "evolla_sts",
+      "label": "Evolla + STS-MPNet",
+      "aliases": [
+        "evolla_10B_dpo_STS-multilingual-mpnet-base-v2"
+      ],
+      "scope": "text_sensitivity",
+      "family": "text",
+      "model_name": "evolla_10B_dpo_STS-multilingual-mpnet-base-v2",
+      "upstream_model_id": null,
+      "historical_revision": "unknown",
+      "revision_evidence": "Frozen result lacks an immutable upstream model revision; recipe identifiers do not prove historical execution",
+      "checkpoint_fingerprint": null,
+      "checkpoint_files": [],
+      "inputs": [
+        "function_text"
+      ],
+      "protein_branch_only": false,
+      "pooling": "frozen_text_encoder_readout",
+      "special_token_policy": null,
+      "pooling_evidence": "Reviewed retained implementation and official protein branch source; not an inferred immutable historical model revision",
+      "score": "cosine",
+      "supervision": "zero_shot_or_control",
+      "result_path": "results/final/evolla_10B_dpo_STS-multilingual-mpnet-base-v2_final.json",
+      "source_result_path": "results/evolla_10B_dpo_STS-multilingual-mpnet-base-v2_final.json",
+      "source_result_sha256": "8bf2d2a54f33bb67b8f93004b7cd701a79542932be8f14b28a6f80dc44fca7cc",
+      "source_result_size_bytes": 3562,
+      "cache_path": "data/embeddings/evolla_answers_STS-multilingual-mpnet-base-v2_poolfull.npz",
+      "cache_metadata_path": "data/metadata/caches/evolla_sts.json",
+      "source_cache_path": null,
+      "source_cache_model": null,
+      "embedding_dimension": 768,
+      "source_cache_size_bytes": 253647991,
+      "checkpoint_path": null,
+      "historical_result_protocol": "archived_reported_metrics; evaluation conventions documented in results/README.md",
+      "license_status": "not_assessed_per_project_scope",
+      "source_scripts": [
+        {
+          "path": "src/eval/run_evolla_generate.py",
+          "sha256": "0a835335e7271ab59cadeaafa6f0703c2ede677512c62a507f87633262c7bc62"
+        },
+        {
+          "path": "src/eval/run_evolla_eval.py",
+          "sha256": "e2806d005bb93737bc32b63102df6d88c24552119b4d1704f72e9d21c30533e5"
+        },
+        {
+          "path": "scripts/run_evolla_baseline.sh",
+          "sha256": "8d51af254e0262d3ed2ee77ba03c6b067800c7badea257ffc3ce8c210d6de2dc"
+        },
+        {
+          "path": "src/eval/eval_benchmark_final.py",
+          "sha256": "74c4229eee971819a804af7070decdfa9296d3b7abe7e698f4c7cdd14cf99ec4"
+        },
+        {
+          "path": "src/eval/metrics.py",
+          "sha256": "ac307b762719bc8370d921449e6b3aabba0100fa6f279047b5c45ab0c2ea62f3"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "protocol": "frozen-backbone-infonce-v1",
+  "inputs": {
+    "benchmark": "data/benchmark/benchmark_final.json",
+    "split": "data/benchmark/split_train_val_test.json"
+  },
+  "training": {
+    "epochs": 20,
+    "samples_per_epoch": 3500000,
+    "batch_size": 256,
+    "seed": 42,
+    "head_lr": 0.001,
+    "temperature_lr": 0.0001,
+    "weight_decay": 0.0001,
+    "temperature": 0.07,
+    "grad_clip": 1.0,
+    "projection_batch_size": 256
+  },
+  "architecture": {
+    "hidden_dim": 512,
+    "output_dim": 128,
+    "activation": "gelu",
+    "layer_norm": true,
+    "l2_normalize": true
+  },
+  "selection": {
+    "split": "val",
+    "criterion": "ALL",
+    "metric": "MAP",
+    "frequency": "each_epoch",
+    "tie": "earliest_epoch",
+    "test_evaluations": 1
+  },
+  "sampling": {
+    "query": "uniform_eligible_training_protein",
+    "partner": "uniform_relevant_partner",
+    "replacement": "across_batches_and_epochs",
+    "unique_endpoints_per_batch": true,
+    "epoch_seed": "seed + zero_based_epoch",
+    "negative_policy": "all_off_diagonal_in_batch_pairs"
+  },
+  "expected": {
+    "pool_size": 89116,
+    "train_size": 88116,
+    "val_size": 500,
+    "test_size": 500,
+    "train_positive_pairs": 3517524,
+    "validation_positive_pairs": 38832
+  },
+  "methods": {
+    "esm2_8M_ft": {
+      "backbone_id": "esm2_8M",
+      "checkpoint_metadata_path": "data/metadata/checkpoints/esm2_8M_ft.json"
+    },
+    "esm2_35M_ft": {
+      "backbone_id": "esm2_35M",
+      "checkpoint_metadata_path": "data/metadata/checkpoints/esm2_35M_ft.json"
+    },
+    "esm2_150M_ft": {
+      "backbone_id": "esm2_150M",
+      "checkpoint_metadata_path": "data/metadata/checkpoints/esm2_150M_ft.json"
+    },
+    "esm2_650M_ft": {
+      "backbone_id": "esm2_650M",
+      "checkpoint_metadata_path": "data/metadata/checkpoints/esm2_650M_ft.json"
+    },
+    "esmc_300M_ft": {
+      "backbone_id": "esmc_300M",
+      "checkpoint_metadata_path": "data/metadata/checkpoints/esmc_300M_ft.json"
+    },
+    "esmc_600M_ft": {
+      "backbone_id": "esmc_600M",
+      "checkpoint_metadata_path": "data/metadata/checkpoints/esmc_600M_ft.json"
+    },
+    "saprot_35M_ft": {
+      "backbone_id": "saprot_35M",
+      "checkpoint_metadata_path": "data/metadata/checkpoints/saprot_35M_ft.json"
+    },
+    "saprot_650M_ft": {
+      "backbone_id": "saprot_650M",
+      "checkpoint_metadata_path": "data/metadata/checkpoints/saprot_650M_ft.json"
+    }
+  }
+}

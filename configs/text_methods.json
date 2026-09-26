@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "snapshot_id": "snapshot-40e64d7-phase0",
+  "scope": "Text recipe overlay; immutable historical methods catalogue remains unchanged",
+  "historical_execution_policy": "Current configured revisions and measured migrated text hashes do not prove the original cache generation revision or input bytes",
+  "methods": [
+    {
+      "id": "evolla_minilm",
+      "encoder_id": "minilm",
+      "description_source": "evolla",
+      "description_path": "data/text/evolla_10B_dpo_v4.jsonl",
+      "description_metadata_path": "data/metadata/text/evolla.json"
+    },
+    {
+      "id": "prot2text_v2",
+      "encoder_id": "minilm",
+      "description_source": "prot2text_v2",
+      "description_path": "data/text/prot2text_v2.jsonl",
+      "description_metadata_path": "data/metadata/text/prot2text_v2.json"
+    },
+    {
+      "id": "instructbiomol",
+      "encoder_id": "minilm",
+      "description_source": "instructbiomol",
+      "description_path": "data/text/instructbiomol.jsonl",
+      "description_metadata_path": "data/metadata/text/instructbiomol.json"
+    },
+    {
+      "id": "interproscan",
+      "encoder_id": "minilm",
+      "description_source": "interproscan",
+      "description_path": "data/text/interproscan_text.jsonl",
+      "description_metadata_path": "data/metadata/text/interproscan.json"
+    },
+    {
+      "id": "swissprot",
+      "encoder_id": "minilm",
+      "description_source": "swissprot",
+      "description_path": "data/text/swissprot_text.jsonl",
+      "description_metadata_path": "data/metadata/text/swissprot.json"
+    },
+    {
+      "id": "evolla_jasper",
+      "encoder_id": "jasper",
+      "description_source": "evolla",
+      "description_path": "data/text/evolla_10B_dpo_v4.jsonl",
+      "description_metadata_path": "data/metadata/text/evolla.json"
+    },
+    {
+      "id": "evolla_qzhou",
+      "encoder_id": "qzhou",
+      "description_source": "evolla",
+      "description_path": "data/text/evolla_10B_dpo_v4.jsonl",
+      "description_metadata_path": "data/metadata/text/evolla.json"
+    },
+    {
+      "id": "evolla_sts",
+      "encoder_id": "sts",
+      "description_source": "evolla",
+      "description_path": "data/text/evolla_10B_dpo_v4.jsonl",
+      "description_metadata_path": "data/metadata/text/evolla.json"
+    }
+  ]
+}

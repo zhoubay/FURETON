@@ -1,0 +1,11 @@
+* text=auto
+*.py text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.cff text eol=lf
+
+# Additional protection for source archives if internal files are ever staged.
+paper export-ignore
+paper/** export-ignore
+TODO.md export-ignore

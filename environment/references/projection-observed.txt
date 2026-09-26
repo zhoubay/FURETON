@@ -1,0 +1,5 @@
+# Observed installed distribution versions, not a complete wheel or transitive lock.
+# Python 3.13.13; CPU fixture tests used torch runtime 2.12.1+cu130.
+# No fresh Torch installation or GPU/full-benchmark training validation.
+numpy==2.4.4
+torch==2.12.1

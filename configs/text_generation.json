@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "recipe_kind": "paper_generation_recipe_not_historical_execution_proof",
+  "methods": {
+    "evolla": {
+      "model_label": "Evolla-10B-DPO",
+      "inputs": [
+        "sequence",
+        "foldseek_3di"
+      ],
+      "system_prompt": "You are an AI expert that can answer any questions about protein.",
+      "user_prompt": "What is the function of this protein?",
+      "protein_max_length_residues": 1024,
+      "protein_tokenizer_positions_with_special_tokens": 1026,
+      "text_max_length_tokens": 512,
+      "three_di_policy": "truncate_to_aa_length_or_right_pad_with_literal_hash",
+      "decoding": {
+        "do_sample": false,
+        "num_beams": 1,
+        "max_new_tokens": 256
+      },
+      "postprocessing": "assistant_marker_extraction_then_strip",
+      "required_assets": [
+        "model_dir",
+        "processor_dir"
+      ],
+      "historical_model_revision": "unknown",
+      "historical_processor_revision": "unknown"
+    },
+    "prot2text_v2": {
+      "model_label": "Prot2Text-V2",
+      "inputs": [
+        "sequence"
+      ],
+      "system_prompt": "You are a scientific assistant specialized in protein function predictions. Given the sequence embeddings and other information of a protein, describe its function clearly and concisely in professional language. ",
+      "user_prompt_prefix": "Sequence embeddings: ",
+      "placeholder_token": "<|reserved_special_token_1|>",
+      "placeholder_token_id": 128003,
+      "pad_token": "<|reserved_special_token_0|>",
+      "pad_token_id": 128002,
+      "eos_token_id": 128009,
+      "sequence_max_length_residues": 1024,
+      "esm_special_tokens": 2,
+      "placeholder_policy": "one_placeholder_per_nonpadding_esm_token",
+      "decoder_padding_side": "left",
+      "decoding": {
+        "do_sample": false,
+        "num_beams": 1,
+        "max_new_tokens": 256
+      },
+      "postprocessing": "decode_generated_ids_without_prompt_then_strip",
+      "required_assets": [
+        "model_dir",
+        "esm_tokenizer_dir",
+        "llama_tokenizer_dir"
+      ],
+      "historical_model_revision": "unknown",
+      "historical_processor_revision": "unknown"
+    },
+    "instructbiomol": {
+      "model_label": "InstructBioMol",
+      "inputs": [
+        "sequence",
+        "foldseek_3di",
+        "sequence_motif_indices"
+      ],
+      "instruction": "What is the function of this protein?",
+      "esm_max_length_tokens": 512,
+      "saprot_max_length_tokens": 512,
+      "llama_max_length_tokens": 450,
+      "llama_length_policy": "native_tokenization_limit_per_prompt_or_sequence_segment_before_protein_embedding_concatenation",
+      "three_di_policy": "require_exact_aa_alignment_then_interleave_lowercase_3di",
+      "motif_policy": "indices_of_ordered_literal_motifs_present_as_sequence_substrings",
+      "projector_hidden_size": 512,
+      "projector_encoder_layers": 2,
+      "projector_decoder_layers": 2,
+      "projector_num_protein_tokens": 32,
+      "num_protein_motifs": 4712,
+      "decoding": {
+        "do_sample": false,
+        "num_beams": 1,
+        "max_new_tokens": 256
+      },
+      "postprocessing": "native_double_quote_removal_then_strip",
+      "required_assets": [
+        "model_dir",
+        "checkout",
+        "esm_model_dir",
+        "saprot_model_dir",
+        "motif_file"
+      ],
+      "historical_model_revision": "unknown",
+      "historical_processor_revision": "unknown"
+    }
+  }
+}
