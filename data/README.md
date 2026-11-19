@@ -2,7 +2,7 @@
 
 English | [简体中文](README.zh-CN.md)
 
-FURETON provides a fixed collection of **89,116 proteins** with sequences, retrieval labels, search results, embeddings, descriptions, and projection heads. Download the ready-to-use data from [XibinBayesZhou/FURETON](https://huggingface.co/datasets/XibinBayesZhou/FURETON).
+FURETON provides a fixed collection of **89,116 proteins** with sequences, retrieval labels, search results, embeddings, descriptions, and projection heads. Download the ready-to-use data from anonymous datasource (will release).
 
 ## Download what you need
 

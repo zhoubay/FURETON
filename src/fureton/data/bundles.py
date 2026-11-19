@@ -17,7 +17,7 @@ CORE_RUNTIME_FILES = frozenset({
     "data/inputs/full_pool.fasta",
     "data/inputs/full_filtered_accessions.txt",
 })
-DEFAULT_REPO_ID = "XibinBayesZhou/FURETON"
+DEFAULT_REPO_ID = "anonymous datasource (will release)"
 CHUNK_SIZE = 4 * 1024 * 1024
 
 

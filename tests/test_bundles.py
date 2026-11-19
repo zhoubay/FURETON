@@ -244,7 +244,7 @@ class BundleTests(unittest.TestCase):
             result = bundles.restore_data(self.target, packages=["benchmark-core"])
         self.assertEqual(result["installed_files"], 3)
         self.assertEqual(hf.hf_hub_download.call_args.kwargs, {
-            "repo_id": "XibinBayesZhou/FURETON", "repo_type": "dataset",
+            "repo_id": "anonymous datasource (will release)", "repo_type": "dataset",
             "filename": "benchmark-core.tar.gz", "revision": "main",
             "cache_dir": str(self.target / "local/huggingface-cache"),
         })
@@ -264,7 +264,7 @@ class BundleTests(unittest.TestCase):
                          ("override/data", "release/v1", "snapshot/v1"))
 
     def test_checked_in_defaults_and_invalid_download_settings(self):
-        self.assertEqual(bundles._download_settings(ROOT, None, None), ("XibinBayesZhou/FURETON", "main", ""))
+        self.assertEqual(bundles._download_settings(ROOT, None, None), ("anonymous datasource (will release)", "main", ""))
         for revision in ("", "bad revision", "bad\x00revision"):
             with self.subTest(revision=revision), self.assertRaisesRegex(ValueError, "revision"):
                 bundles._download_settings(self.target, None, revision)

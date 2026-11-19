@@ -2,7 +2,7 @@
 
 [English](README.md) | 简体中文
 
-FURETON 提供包含 **89,116 个蛋白**的固定数据集，包括序列、检索标签、搜索结果、嵌入、描述和投影头。从 [XibinBayesZhou/FURETON](https://huggingface.co/datasets/XibinBayesZhou/FURETON) 下载已经构建好的数据即可使用。
+FURETON 提供包含 **89,116 个蛋白**的固定数据集，包括序列、检索标签、搜索结果、嵌入、描述和投影头。从 anonymous datasource (will release) 下载已经构建好的数据即可使用。
 
 ## 按任务下载
 

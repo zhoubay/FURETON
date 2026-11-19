@@ -6,7 +6,7 @@ FURETON 是一个**在联合序列与结构相似性控制下进行蛋白功能�
 
 ## 先得到一个结果
 
-在仓库根目录使用 Python 3.10+ 执行以下命令。示例从 [XibinBayesZhou/FURETON](https://huggingface.co/datasets/XibinBayesZhou/FURETON) 下载数据，在 CPU 上评估已有 ESM2-8M 嵌入，无需模型权重或 GPU。
+在仓库根目录使用 Python 3.10+ 执行以下命令。示例从 anonymous datasource (will release) 下载数据，在 CPU 上评估已有 ESM2-8M 嵌入，无需模型权重或 GPU。
 
 ```bash
 python3 -m venv .venv

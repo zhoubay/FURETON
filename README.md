@@ -6,7 +6,7 @@ A benchmark for **functional protein retrieval under joint sequence and structur
 
 ## Get a first result
 
-Run these commands from the repository root with Python 3.10+. The example downloads data from [XibinBayesZhou/FURETON](https://huggingface.co/datasets/XibinBayesZhou/FURETON) and evaluates the supplied ESM2-8M embeddings on CPU; model weights and a GPU are unnecessary.
+Run these commands from the repository root with Python 3.10+. The example downloads data from anonymous datasource (will release) and evaluates the supplied ESM2-8M embeddings on CPU; model weights and a GPU are unnecessary.
 
 ```bash
 python3 -m venv .venv
